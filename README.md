@@ -13,7 +13,7 @@
 <br />
 <br />
 
-I'm a **Hybrid Creative Developer & Motion Designer** based in Accra, Ghana 🌍. I specialize in bridging the gap between high-end design, video production, and scalable frontend engineering.
+I'm a **Frontend Engineer | Product Design & Design Engineering** based in Accra, Ghana 🌍. I specialize in bridging the gap between high-end design, video production, and scalable frontend engineering.
 
 <img align="right" alt="Creative Developer GIF" width="300" src="https://i.pinimg.com/originals/e4/26/70/e426702edf874b181aced1e2fa5c6cde.gif" />
 
